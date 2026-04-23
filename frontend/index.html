@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Premium Goods (Admin Mode)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">AURA | PREMIUM GOODS</div>
+        <div class="nav-links">
+            <a href="#">NEW ARRIVALS</a>
+            <a href="#">SHOP</a>
+            <!-- เอาบรรทัดลิงก์ไปหน้าแอดมินออก เพราะเราจะรวมไว้ในหน้านี้แล้ว -->
+        </div>
+        <div class="nav-icons">🔍 👤 🛒(0)</div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Elevate Your Home</h1>
+            <p>Discover curated designs for modern living.</p>
+        </div>
+    </header>
+
+    <!-- ============================================== -->
+    <!-- [โซนแอดมิน] เอาฟอร์มมายัดไว้ตรงนี้เพื่อให้เพิ่มของง่ายๆ -->
+    <section style="background-color: #f0f4f8; padding: 40px 20px;">
+        <div style="background: white; max-width: 500px; margin: 0 auto; padding: 30px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+            <h2 style="margin-bottom: 5px; color: #3b4bff;">🛠️ โหมด Admin (เพิ่มสินค้าด่วน)</h2>
+            <p style="color: #666; margin-bottom: 20px; font-size: 0.9rem;">เพิ่มสินค้าตรงนี้ปุ๊บ ระบบจะอัปเดตลงหน้าเว็บด้านล่างนี้ทันที!</p>
+    
+            <input type="text" id="nameInput" placeholder="ชื่อสินค้าใหม่" required style="width: 100%; padding: 12px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 6px;">
+            <input type="number" id="priceInput" placeholder="ราคาสินค้า (ตัวเลข)" required style="width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid #ddd; border-radius: 6px;">
+    
+            <button id="submitBtn" class="buy-btn" style="background-color: #111;">➕ เพิ่มสินค้าลงร้าน</button>
+            <p id="statusMsg" style="margin-top: 15px; font-weight: bold; text-align: center; font-size: 0.9rem;"></p>
+        </div>
+    </section>
+    <!-- ============================================== -->
+
+    <!-- [โซนหน้าร้านลูกค้า] -->
+    <main class="container">
+        <div class="section-title">
+            <h2>FEATURED PRODUCTS</h2>
+            <p>สินค้าทั้งหมดที่ดึงมาจาก Spring Boot</p>
+        </div>
+        
+        <div id="product-list" class="grid-layout">
+            <p style="text-align:center; width:100%;">กำลังโหลดสินค้า...</p>
+        </div>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
